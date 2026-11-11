@@ -161,30 +161,58 @@
     <section class="section portfolio" id="portfolio">
       <div class="section-label reveal"><span>04</span> Selected projects</div>
       <div class="portfolio-head reveal">
-        <div class="section-heading"><p class="kicker">Portfolio</p><h2>Analysis turned into <em>working solutions.</em></h2></div>
-        <div class="filters" role="group" aria-label="Filter projects">
-          <button class="filter active" data-filter="all">All projects</button>
-          <button class="filter" data-filter="data-science">Data Science</button>
-          <button class="filter" data-filter="data-analytics">Data Analytics</button>
-          <button class="filter" data-filter="consulting">Consulting</button>
-        </div>
+        <div class="section-heading"><p class="kicker">Portfolio</p><h2>Three projects. <em>From data to decisions.</em></h2><p>Customer segmentation, SQL analysis, and sales reporting.</p></div>
       </div>
       <div class="project-grid">
-        <article class="project project-large reveal" data-category="data-science data-analytics">
+        <article class="project project-large reveal" id="rfm-thesis" data-category="data-science data-analytics">
           <div class="project-art art-ai" aria-hidden="true"><div class="mini-chart"><i style="height:35%"></i><i style="height:55%"></i><i style="height:42%"></i><i style="height:78%"></i><i style="height:92%"></i></div><div class="cluster c1"></div><div class="cluster c2"></div><div class="cluster c3"></div><span class="art-label">RFM → K-MEANS → AI</span></div>
-          <div class="project-body"><div class="project-meta"><span>Data Science</span><span>2026</span></div><h3>Automated Customer Segmentation & Marketing Strategy</h3><p>An end-to-end workflow that cleans customer data, performs RFM analysis and K-Means clustering, and generates segment-specific recommendations.</p><div class="project-result"><strong>3.6 min</strong><span>automated runtime vs. approximately 1.5 hours manually</span></div></div>
+          <div class="project-body">
+            <div class="project-meta"><span>Machine Learning</span><span>Thesis · 2026</span></div>
+            <h3>RFM &amp; K-Means — Thesis</h3>
+            <p>Segment customers using Recency, Frequency, and Monetary analysis with K-Means clustering, then automate AI-generated marketing recommendations for each segment.</p>
+            <p><strong>Tools:</strong> Python · RFM · K-Means · n8n · Generative AI</p>
+            <div class="project-result"><strong>3.6 min</strong><span>automated runtime vs. approximately 1.5 hours manually</span></div>
+            <p><a class="button button-primary" href="https://doi.org/10.5281/zenodo.21308327" target="_blank" rel="noopener noreferrer">View thesis research <span aria-hidden="true">↗</span></a></p>
+          </div>
         </article>
-        <article class="project reveal" data-category="data-analytics">
-          <div class="project-art art-process" aria-hidden="true"><div class="process-old">1.5 months</div><div class="process-line"><i></i><i></i><i></i></div><div class="process-new">1 week</div></div>
-          <div class="project-body"><div class="project-meta"><span>Data & Process Analysis</span><span>PERSOL APAC</span></div><h3>Magnit VMS Process Improvement</h3><p>Analyzed workflow gaps, standardized operating procedures, and improved the Magnit VMS process to reduce turnaround time by 83%.</p></div>
+        <article class="project reveal" id="sql-database" data-category="data-analytics">
+          <div class="project-art art-process" aria-hidden="true">
+            <svg viewBox="0 0 560 280" width="100%" height="280" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M185 140H275M275 75V205M275 75H340M275 140H340M275 205H340" stroke="#607397" stroke-width="2"/>
+              <path d="M95 90V190C95 215 185 215 185 190V90" fill="#152c50" stroke="#29c7ac" stroke-width="2"/>
+              <ellipse cx="140" cy="90" rx="45" ry="16" fill="#1d4166" stroke="#29c7ac" stroke-width="2"/>
+              <path d="M95 125C95 150 185 150 185 125M95 158C95 183 185 183 185 158" stroke="#29c7ac" stroke-width="2"/>
+              <g fill="#182d4c" stroke="#4169e1"><rect x="340" y="55" width="135" height="40" rx="6"/><rect x="340" y="120" width="135" height="40" rx="6"/><rect x="340" y="185" width="135" height="40" rx="6"/></g>
+              <g fill="#dbe3ff" font-family="sans-serif" font-size="14" text-anchor="middle"><text x="407" y="80">Customers</text><text x="407" y="145">Orders</text><text x="407" y="210">Products</text></g>
+              <text x="95" y="45" fill="#aebbd0" font-family="sans-serif" font-size="12" letter-spacing="2">RELATIONAL DATA → BUSINESS INSIGHTS</text>
+            </svg>
+          </div>
+          <div class="project-body">
+            <div class="project-meta"><span>SQL Database</span><span>Olist E-Commerce</span></div>
+            <h3>SQL Database</h3>
+            <p>Query a relational e-commerce database to analyze sales trends, product categories, customer behavior, seller performance, and delivery satisfaction.</p>
+            <p><strong>Tools:</strong> SQL Server · Joins · Aggregations · Data Exploration</p>
+            <a class="button button-primary" href="https://github.com/CordiriantoAlvian/retail-ecommerce-sql-analysis" target="_blank" rel="noopener noreferrer">View SQL project <span aria-hidden="true">↗</span></a>
+          </div>
         </article>
-        <article class="project reveal" data-category="consulting data-analytics">
-          <div class="project-art art-market" aria-hidden="true"><div class="map-dot d1"></div><div class="map-dot d2"></div><div class="map-dot d3"></div><div class="market-card"><strong>150+</strong><span>responses</span></div><div class="market-card second"><strong>6</strong><span>research sessions</span></div></div>
-          <div class="project-body"><div class="project-meta"><span>Consulting Analytics</span><span>SystemEver</span></div><h3>Indonesia ERP Market Assessment</h3><p>Combined survey analysis, focus groups, expert interviews, and competitor benchmarking to develop three go-to-market recommendations.</p></div>
-        </article>
-        <article class="project reveal" data-category="consulting data-analytics">
-          <div class="project-art art-billing" aria-hidden="true"><div class="bill-sheet"><span></span><span></span><span></span><span></span></div><div class="bill-value">12 months<small>estimated payback</small></div></div>
-          <div class="project-body"><div class="project-meta"><span>Consulting</span><span>Vice Project Leader</span></div><h3>Acquisition & Market-Entry Assessment</h3><p>Led five associate consultants in evaluating two F&amp;B targets, benchmarking 12 competitors, and developing financial and payback analysis.</p></div>
+        <article class="project reveal" id="ecommerce-dashboard" data-category="data-analytics">
+          <div class="project-art art-market" aria-hidden="true">
+            <svg viewBox="0 0 560 280" width="100%" height="280" fill="none" xmlns="http://www.w3.org/2000/svg" style="position:relative">
+              <rect x="55" y="35" width="450" height="215" rx="10" fill="#fff" stroke="#b9c7ec"/>
+              <g fill="#eff3fc"><rect x="75" y="57" width="125" height="48" rx="5"/><rect x="217" y="57" width="125" height="48" rx="5"/><rect x="359" y="57" width="125" height="48" rx="5"/></g>
+              <g fill="#4169e1" font-family="sans-serif" font-size="12" text-anchor="middle"><text x="137" y="85">NET SALES</text><text x="279" y="85">PROFIT</text><text x="421" y="85">SALES TRENDS</text></g>
+              <path d="M78 217H280M78 126V217" stroke="#dce3ec"/>
+              <path d="M85 200L120 184L154 192L189 161L223 169L268 133" stroke="#4169e1" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+              <g fill="#29c7ac"><rect x="316" y="171" width="23" height="46" rx="3"/><rect x="353" y="150" width="23" height="67" rx="3"/><rect x="390" y="163" width="23" height="54" rx="3"/><rect x="427" y="130" width="23" height="87" rx="3"/></g>
+              <path d="M307 217H473" stroke="#dce3ec"/>
+            </svg>
+          </div>
+          <div class="project-body">
+            <div class="project-meta"><span>Business Intelligence</span><span>Power BI</span></div>
+            <h3>E-Commerce Sales Dashboard</h3>
+            <p>An interactive sales dashboard tracking net sales, profit, product performance, and trends, with product-category and date filters to explore business performance.</p>
+            <p><strong>Tools:</strong> Power BI · Power Query · DAX · Data Visualization</p>
+          </div>
         </article>
       </div>
     </section>
