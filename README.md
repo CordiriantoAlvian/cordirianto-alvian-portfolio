@@ -9,6 +9,7 @@ This repository publishes directly from the `main` branch. The site uses plain H
 ## Content
 
 - Data analytics and data science profile
-- PERSOL APAC and Magnit VMS process-improvement experience
+- PERSOL APAC HRIS and Vendor Management System process-improvement experience
+- Mentors Tutoring Service (founder and owner)
 - Vice Project Leader and consulting internship experience
 - Selected analytics, machine-learning, and consulting projects
