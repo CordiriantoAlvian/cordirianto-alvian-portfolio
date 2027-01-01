@@ -13,3 +13,4 @@ This repository publishes directly from the `main` branch. The site uses plain H
 - Mentors Tutoring Service (founder and owner)
 - Vice Project Leader and consulting internship experience
 - Selected analytics, machine-learning, and consulting projects
+- Mentors Tutoring Platform: website, e-learning and LMS, with a link to the live demo
